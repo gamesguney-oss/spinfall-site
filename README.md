@@ -1,2 +1,6 @@
 # spinfall-site
-Spinfall Battle - support and privacy pages
+
+Spinfall Battle destek ve gizlilik sayfalari (GitHub Pages).
+
+- Destek: https://gamesguney-oss.github.io/spinfall-site/
+- Gizlilik: https://gamesguney-oss.github.io/spinfall-site/privacy.html
